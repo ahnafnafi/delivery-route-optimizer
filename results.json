@@ -1,0 +1,32 @@
+{
+  "stops": 100,
+  "best_known": 776.1,
+  "my_improver_3_runs": [
+    788.8,
+    786.7,
+    782.8
+  ],
+  "plans": {
+    "Nearest stop first": {
+      "distance": 1391.5,
+      "vans": 5,
+      "above_best_pct": 79.29390542455867
+    },
+    "My improver (20 s)": {
+      "distance": 786.7,
+      "vans": 5,
+      "above_best_pct": 1.3658033758536359
+    },
+    "OR-Tools (20 s)": {
+      "distance": 865.5,
+      "vans": 4,
+      "above_best_pct": 11.519134132199449
+    }
+  },
+  "wider_windows": {
+    "0": 786.6,
+    "15": 761.1,
+    "30": 731.2,
+    "60": 711.5
+  }
+}
